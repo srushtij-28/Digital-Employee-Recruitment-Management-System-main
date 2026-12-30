@@ -1,0 +1,33 @@
+1. Features
+- Add and manage job openings.
+- Register candidates.
+- Store candidate skills and qualifications.
+- Apply candidates for available jobs.
+- Prevent duplicate applications.
+- Track application status.
+- Schedule interviews.
+- Record interview results.
+- Shortlist or reject candidates.
+- Track hired candidates.
+- Generate recruitment dashboard.
+- Export recruitment reports to CSV.
+
+2. Project structure
+Employee_Recruitment_System/
+│
+├── data/
+│   ├── candidates.json
+│   ├── jobs.json
+│   └── applications.json
+│
+├── services/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── recruitment_manager.py
+│
+├── exports/
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
